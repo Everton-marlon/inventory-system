@@ -1,2 +1,23 @@
- 
+ # Sistema de Alerta de Estoque Mínimo  (Mão no código python puro)
+
+Script em Python para validação de níveis de estoque e emissão de alertas de compra com base em categorias específicas de produtos.
+
+## 📋 Funcionamento
+
+O programa solicita três informações ao usuário: nome do produto, categoria e quantidade atual. Caso os dados sejam válidos, ele avalia se o estoque está abaixo do limite crítico definido para aquela categoria.
+
+### Regras de Negócio (Estoque Mínimo)
+
+| Categoria | Estoque Mínimo |
+| :--- | :--- |
+| `medicamentos` | 75 unidades |
+| `limpeza` | 30 unidades |
+| **Outras** (Padrão) | 50 unidades |
+
+---
+
+## 🛠️ Fluxo de Lógica
+
+1. **Entrada de Dados**: Captura `produto`, `categoria` e `qtd` via terminal.
+2. **Validação de Preenchimento**: Verifica se nenhum dos campos foi enviado em branco (`if produto and categoria and qtd`).
 
